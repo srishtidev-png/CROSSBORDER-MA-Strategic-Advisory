@@ -1,0 +1,6 @@
+company,ticker,basis,currency,period_end,source,q3_revenue,q3_earnings,share_price,shares_m,net_debt,ltm_revenue,ltm_ebitda,ltm_earnings,coverage,market_date,market_source
+Fictional Steel Peer 1,FIC1,US GAAP,USDm,2023-09-30,SYN,1900,177,,,,,,,Generated same-date market and statement inputs,,
+Fictional Steel Peer 2,FIC2,US GAAP,USDm,2023-09-30,SYN,2250,189,,,,,,,Generated same-date market and statement inputs,,
+Fictional Steel Peer 3,FIC3,US GAAP,USDm,2023-09-30,SYN,2600,201,,,,,,,Generated same-date market and statement inputs,,
+Fictional Steel Peer 4,FIC4,IFRS,USDm,2023-09-30,SYN,2950,213,,,,,,,Generated same-date market and statement inputs,,
+Fictional Steel Peer 5,FIC5,IFRS,USDm,2023-09-30,SYN,3300,225,,,,,,,Generated same-date market and statement inputs,,

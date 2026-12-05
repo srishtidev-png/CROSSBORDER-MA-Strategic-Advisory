@@ -1,0 +1,11 @@
+phase,metric,value,unit,source
+announcement,offer,46,USD/share,SYN
+announcement,reported_premium,0.25,decimal,SYN
+announcement,headline_equity,9200,USDm,SYN
+announcement,headline_ev,10500,USDm,SYN
+announcement,december_15_share_close,36.8,USD/share,SYN
+announcement,precise_equity,9200,USDm,SYN
+announcement,precise_ev,10450,USDm,SYN
+announcement,target_termination_fee,310,USDm,SYN
+announcement,parent_termination_fee,310,USDm,SYN
+review,closing_consideration,9250,USDm,SYN_REVIEW

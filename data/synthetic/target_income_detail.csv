@@ -1,0 +1,6 @@
+period,source,currency,total_sales,cost_of_sales,sga,da,reported_operating_costs,reported_ebit,interest_expense,interest_income,net_financial_costs,pretax,tax,attributable_income
+FY2020,SYN,USDm,8000,6616,200,424,7240,760,144,0,144,616,154,462
+FY2021,SYN,USDm,9000,7468,200,477,8145,855,162,0,162,693,173,520
+FY2022,SYN,USDm,10400,8661,200,551,9412,988,187,0,187,801,200,601
+9M2022,SYN,USDm,7700,6360,200,408,6968,732,139,0,139,593,148,445
+9M2023,SYN,USDm,8200,6786,200,435,7421,779,148,0,148,631,158,473

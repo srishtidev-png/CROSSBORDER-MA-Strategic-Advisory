@@ -1,0 +1,14 @@
+name,value,unit,rationale
+fees,73,USDm,Fictional modelling input for the offline demonstration
+new_debt_share,0.75,decimal,Fictional modelling input for the offline demonstration
+buyer_cash_yield,0.03,decimal,Fictional modelling input for the offline demonstration
+annual_amortization,0.05,decimal,Fictional modelling input for the offline demonstration
+pp_and_e_step_up,875,USDm,Fictional modelling input for the offline demonstration
+intangible_step_up,285,USDm,Fictional modelling input for the offline demonstration
+pp_and_e_life,15,years,Fictional modelling input for the offline demonstration
+intangible_life,10,years,Fictional modelling input for the offline demonstration
+run_rate_synergy,285,USDm,Fictional modelling input for the offline demonstration
+integration_year_1,185,USDm,Fictional modelling input for the offline demonstration
+integration_year_2,92,USDm,Fictional modelling input for the offline demonstration
+fx_jpy_per_usd,135,JPY/USD,Fictional modelling input for the offline demonstration
+fx_hedged_share,0.50,decimal,Fictional modelling input for the offline demonstration

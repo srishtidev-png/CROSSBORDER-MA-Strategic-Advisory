@@ -1,0 +1,3 @@
+period,source,currency,cfo,cfi,cff,fx,opening_cash,closing_cash,capex,da,operating_profit,finance_income,finance_cost,pretax,tax
+FY2021,SYN,JPYm,388000,-320000,-46000,0,290000,312000,320000,220000,350000,2000,16000,336000,94080
+FY2022,SYN,JPYm,388000,-320000,-46000,0,312000,334000,320000,220000,370000,2000,16000,356000,99680

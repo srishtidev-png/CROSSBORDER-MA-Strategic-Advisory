@@ -1,0 +1,4 @@
+end,currency,basis,source,cash,assets,liabilities,equity,current_debt,long_term_debt,parent_equity,goodwill
+2021-12-31,USDm,US GAAP,SYN,1000,10000,4400,5600,165,2385,5500,340
+2022-12-31,USDm,US GAAP,SYN,1100,10240,4500,5740,165,2385,5640,340
+2023-09-30,USDm,US GAAP,SYN,1300,10480,4600,5880,165,2385,5780,340

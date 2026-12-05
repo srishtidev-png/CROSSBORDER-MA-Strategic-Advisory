@@ -1,0 +1,7 @@
+announced,acquirer,target,route,source,price_usdm,ev_usdm,ebitda_usdm,reported_multiple,definition,include_ltm_control,audit_treatment
+2015-06-01,Fictional Strategic Buyer 1,Fictional Steel Asset 1,Steel,SYN,900,900,150,,Control EV / LTM EBITDA,yes,Include comparable control deal
+2016-06-01,Fictional Strategic Buyer 2,Fictional Steel Asset 2,Steel,SYN,1075,1075,170,,Control EV / LTM EBITDA,yes,Include comparable control deal
+2017-06-01,Fictional Strategic Buyer 3,Fictional Steel Asset 3,Steel,SYN,1250,1250,190,,Control EV / LTM EBITDA,yes,Include comparable control deal
+2018-06-01,Fictional Strategic Buyer 4,Fictional Steel Asset 4,Steel,SYN,1425,1425,210,,Control EV / LTM EBITDA,yes,Include comparable control deal
+2019-06-01,Fictional Strategic Buyer 5,Fictional Steel Asset 5,Steel,SYN,1600,1600,,,EBITDA unavailable,no,Exclude incomplete denominator
+2020-06-01,Fictional Strategic Buyer 6,Fictional Steel Asset 6,Steel,SYN,1775,1775,,,EBITDA unavailable,no,Exclude incomplete denominator

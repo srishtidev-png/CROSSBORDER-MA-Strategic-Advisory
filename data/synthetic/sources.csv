@@ -1,0 +1,3 @@
+id,published,phase,document,url,locator
+SYN,2023-12-15,announcement,Invented announcement fixture,,data/synthetic
+SYN_REVIEW,2025-02-01,review,Invented subsequent-event fixture,,data/synthetic

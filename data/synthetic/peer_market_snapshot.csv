@@ -1,0 +1,6 @@
+ticker,market_date,share_price,source,statement_source,shares_m,shares_date,balance_date,current_debt,long_debt,cash,short_investments,book_nci,definition
+FIC1,2023-12-15,32,SYN,SYN,150,2023-11-01,2023-09-30,100,900,320,75,20,Market cap plus carrying debt less cash and liquid investments; book NCI separately
+FIC2,2023-12-15,42,SYN,SYN,163,2023-11-01,2023-09-30,120,1080,380,75,55,Market cap plus carrying debt less cash and liquid investments; book NCI separately
+FIC3,2023-12-15,52,SYN,SYN,176,2023-11-01,2023-09-30,140,1260,440,75,90,Market cap plus carrying debt less cash and liquid investments; book NCI separately
+FIC4,2023-12-15,62,SYN,SYN,189,2023-11-01,2023-09-30,160,1440,500,75,125,Market cap plus carrying debt less cash and liquid investments; book NCI separately
+FIC5,2023-12-15,72,SYN,SYN,202,2023-11-01,2023-09-30,180,1620,560,75,160,Market cap plus carrying debt less cash and liquid investments; book NCI separately

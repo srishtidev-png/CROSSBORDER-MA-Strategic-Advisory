@@ -1,0 +1,10 @@
+name,value,unit,rationale
+target_amortization,0.03,decimal,Fictional modelling input for the offline demonstration
+target_payout,0.15,decimal,Fictional modelling input for the offline demonstration
+buyer_growth,0.02,decimal,Fictional modelling input for the offline demonstration
+buyer_ebit_margin,0.085,decimal,Fictional modelling input for the offline demonstration
+buyer_da_margin,0.055,decimal,Fictional modelling input for the offline demonstration
+buyer_interest_rate,0.025,decimal,Fictional modelling input for the offline demonstration
+buyer_tax,0.28,decimal,Fictional modelling input for the offline demonstration
+buyer_nci_share,0.06,decimal,Fictional modelling input for the offline demonstration
+max_leverage,3.5,multiple,Fictional modelling input for the offline demonstration

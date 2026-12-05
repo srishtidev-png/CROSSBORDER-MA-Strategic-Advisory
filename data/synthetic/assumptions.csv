@@ -1,0 +1,13 @@
+name,value,unit,rationale
+growth,0.02,decimal,Fictional modelling input for the offline demonstration
+margin,0.12,decimal,Fictional modelling input for the offline demonstration
+da,0.05,decimal,Fictional modelling input for the offline demonstration
+capex,0.07,decimal,Fictional modelling input for the offline demonstration
+nwc,0.10,decimal,Fictional modelling input for the offline demonstration
+tax,0.25,decimal,Fictional modelling input for the offline demonstration
+risk_free,0.04,decimal,Fictional modelling input for the offline demonstration
+beta,1.2,multiple,Fictional modelling input for the offline demonstration
+erp,0.055,decimal,Fictional modelling input for the offline demonstration
+cost_debt,0.065,decimal,Fictional modelling input for the offline demonstration
+debt_weight,0.30,decimal,Fictional modelling input for the offline demonstration
+terminal_growth,0.02,decimal,Fictional modelling input for the offline demonstration
